@@ -544,6 +544,15 @@ h1,h2{font-weight:500;letter-spacing:-.012em}
 @media (min-width:901px){.hero{padding-top:clamp(28px,3.5vw,48px)}.portrait img{aspect-ratio:auto;height:clamp(460px,calc(100svh - 250px),680px)}}
 .badge{container-type:inline-size}.badge b{white-space:nowrap;font-size:clamp(22px,3vw,42px);font-size:min(44px,18cqi)}
 @media (prefers-reduced-motion:reduce){.portrait img{filter:none}.timeline li::before{transition:none}}
+.ti18n{position:relative;display:inline-flex;align-items:center}
+.ti18n>button{display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:var(--ink-2);font:inherit;font-size:14px;font-weight:500;padding:8px 12px;border-radius:999px;cursor:pointer}
+.ti18n>button:hover{background:var(--soft);color:var(--ink)}
+.ti18n-m{position:absolute;top:calc(100% + 8px);right:0;min-width:170px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px;display:grid;z-index:80;box-shadow:0 18px 50px rgba(0,0,0,.12)}
+.ti18n-m[hidden]{display:none}
+.ti18n-m a{padding:10px 12px;border-radius:4px;font-size:14px;color:var(--ink)}
+.ti18n-m a:hover{background:var(--soft)}
+.ti18n-m a[aria-current="true"]{color:var(--green);font-weight:600}
+h1,h2,h3,.claim,.eyebrow{overflow-wrap:break-word;hyphens:auto}.story>*,.hero-grid>*{min-width:0}
 </style>
 </head>
 <body>
@@ -820,5 +829,6 @@ h1,h2{font-weight:500;letter-spacing:-.012em}
 <script>(function(){var R=matchMedia('(prefers-reduced-motion: reduce)').matches,img=document.querySelector('.portrait img');
 if(img&&!R){var f=function(){var p=Math.min(1,Math.max(0,scrollY/(innerHeight*.5)));img.style.setProperty('--gs',(0.92*(1-p)).toFixed(3))};addEventListener('scroll',f,{passive:true});f()}
 var tl=document.querySelector('.timeline');if(tl){[].forEach.call(tl.children,function(li,i){li.style.setProperty('--i',i)});if(R||!('IntersectionObserver' in window)){tl.classList.add('in')}else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){tl.classList.add('in');io.disconnect()}})},{rootMargin:'0px 0px -15% 0px'});io.observe(tl)}}})();</script>
+<script src="/i18n.js?v=20261206" defer></script>
 </body>
 </html>

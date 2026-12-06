@@ -29,7 +29,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -520,6 +520,27 @@ a.card:hover .url svg{transform:translate(2px,-2px)}
 .rc p{margin-top:10px;font-size:15.5px;color:var(--mute);line-height:1.55}
 .more-link{margin-top:36px}
 @media (max-width:900px){.grid3{grid-template-columns:1fr}}
+
+/* editorial dez/2026: títulos serifados, menos arredondado, números de revista, efeitos de assinatura */
+:root{--serif:"Cormorant Garamond",Georgia,serif}
+h1,h2,.hero .claim,.quote blockquote,.badge b,.stat b{font-family:var(--serif);font-size-adjust:.46}
+h1,h2{font-weight:500;letter-spacing:-.012em}
+.hero h1{font-weight:500;letter-spacing:-.02em;line-height:.92}
+.hero .claim{font-style:italic;font-weight:500;color:var(--green-2)}
+.quote blockquote{font-style:italic;font-weight:500}
+.tag{background:none;padding:0;border-radius:0;gap:12px;font-size:12px;letter-spacing:.2em;text-transform:uppercase}.tag i{width:28px;height:1px;border-radius:0}
+.pill,.menu a{border-radius:3px}
+.card,.rc,.media-card,.honors,.contact-box{border-radius:6px}
+.portrait img,.g .ph,.talk .thumb,.stat{border-radius:4px}
+.portrait{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}.portrait img{grid-column:1/-1}
+.badge,.badge.b2{position:static;background:none;box-shadow:none;border-radius:0;padding:14px 0 0;margin-top:20px;border-top:1px solid var(--line)}
+.badge b{font-weight:500;font-size:clamp(36px,3.6vw,50px);letter-spacing:-.01em;color:var(--green)}
+.stat b{font-weight:500}
+.portrait img{filter:grayscale(var(--gs,0));transition:filter .25s linear}
+.timeline li::before{transition:width 1.3s var(--ease);transition-delay:calc(var(--i,0)*.12s)}
+.timeline.in li::before{width:100%}
+@media (max-width:900px){.totop{display:none!important}}
+@media (prefers-reduced-motion:reduce){.portrait img{filter:none}.timeline li::before{transition:none}}
 </style>
 </head>
 <body>
@@ -692,8 +713,8 @@ a.card:hover .url svg{transform:translate(2px,-2px)}
     </div>
     <div class="grid3">
       <a class="rc" href="/artigos/o-100-por-cento-nao-existe/"><img src="img/WhatsApp%20Image%202026-12-01%20at%2006.01.14%20(2).jpeg" alt="Ronaldo Ternus, empresário catarinense" loading="lazy" width="800" height="500"><div class="b"><span class="t">Vendas</span><h3>O 100% não existe</h3><p>Sobre expectativa aumentada: por que prometer perfeição na venda gera frustração, e por que alinhar a expectativa e ter um suporte que resolve gera mais confiança.</p></div></a>
-      <a class="rc" href="/artigos/no-setor-moveleiro-a-venda-comeca-depois-do-contrato/"><img src="img/ronaldo-ternus-mentoria-comercial.webp" srcset="img/ronaldo-ternus-mentoria-comercial-640.webp 640w, img/ronaldo-ternus-mentoria-comercial.webp 1125w" sizes="(max-width:900px) 92vw, 380px" alt="Ronaldo Ternus em reunião de mentoria comercial no setor moveleiro" loading="lazy" width="800" height="500"><div class="b"><span class="t">Pós-venda</span><h3>No setor moveleiro, a venda começa depois do contrato</h3><p>Por que o pós-venda decide o sucesso de lojas de móveis planejados e marcenarias, e o que precisa estar organizado entre a assinatura do contrato e a montagem.</p></div></a>
-      <a class="rc" href="/artigos/ter-agenda-nao-e-fazer-gestao-do-tempo/"><img src="img/ronaldo-ternus-treinamento-xclub.webp" srcset="img/ronaldo-ternus-treinamento-xclub-640.webp 640w, img/ronaldo-ternus-treinamento-xclub.webp 1600w" sizes="(max-width:900px) 92vw, 380px" alt="Ronaldo Ternus apresentando indicadores em treinamento para empresários" loading="lazy" width="800" height="500"><div class="b"><span class="t">Gestão</span><h3>Ter agenda não é fazer gestão do tempo</h3><p>Do empresário que só apaga incêndio ao que cronometra até o café: o caminho para organizar o tempo sem virar refém da agenda e sobrar espaço para o estratégico.</p></div></a>
+      <a class="rc" href="/artigos/no-setor-moveleiro-a-venda-comeca-depois-do-contrato/"><img src="img/ronaldo-ternus-criativy-talk-ep01.webp" srcset="img/ronaldo-ternus-criativy-talk-ep01-640.webp 640w, img/ronaldo-ternus-criativy-talk-ep01.webp 1600w" sizes="(max-width:900px) 92vw, 380px" alt="Ronaldo Ternus conversando sobre negócios no estúdio do Criativy Talk" loading="lazy" width="800" height="500"><div class="b"><span class="t">Pós-venda</span><h3>No setor moveleiro, a venda começa depois do contrato</h3><p>Por que o pós-venda decide o sucesso de lojas de móveis planejados e marcenarias, e o que precisa estar organizado entre a assinatura do contrato e a montagem.</p></div></a>
+      <a class="rc" href="/artigos/ter-agenda-nao-e-fazer-gestao-do-tempo/"><img src="img/ronaldo-ternus-retrato-perfil.webp" srcset="img/ronaldo-ternus-retrato-perfil-640.webp 640w, img/ronaldo-ternus-retrato-perfil.webp 1066w" sizes="(max-width:900px) 92vw, 380px" alt="Ronaldo Ternus em retrato de perfil" loading="lazy" width="800" height="500" style="object-position:50% 22%"><div class="b"><span class="t">Gestão</span><h3>Ter agenda não é fazer gestão do tempo</h3><p>Do empresário que só apaga incêndio ao que cronometra até o café: o caminho para organizar o tempo sem virar refém da agenda e sobrar espaço para o estratégico.</p></div></a>
     </div>
     <p class="more-link"><a class="pill light" href="/artigos/">Ver todos os artigos <svg><use href="#i-arrow"/></svg></a></p>
   </div>
@@ -793,5 +814,8 @@ a.card:hover .url svg{transform:translate(2px,-2px)}
 })();
 </script>
 <script src="/totop.js" defer></script>
+<script>(function(){var R=matchMedia('(prefers-reduced-motion: reduce)').matches,img=document.querySelector('.portrait img');
+if(img&&!R){var f=function(){var p=Math.min(1,Math.max(0,scrollY/(innerHeight*.5)));img.style.setProperty('--gs',(0.92*(1-p)).toFixed(3))};addEventListener('scroll',f,{passive:true});f()}
+var tl=document.querySelector('.timeline');if(tl){[].forEach.call(tl.children,function(li,i){li.style.setProperty('--i',i)});if(R||!('IntersectionObserver' in window)){tl.classList.add('in')}else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){tl.classList.add('in');io.disconnect()}})},{rootMargin:'0px 0px -15% 0px'});io.observe(tl)}}})();</script>
 </body>
 </html>

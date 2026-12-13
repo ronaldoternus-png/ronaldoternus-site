@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ronaldoternus.com.br/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://ronaldoternus.com.br/img/ronaldo-ternus-empresario.webp</image:loc></image:image>
     <image:image><image:loc>https://ronaldoternus.com.br/img/ronaldo-ternus-treinamento-xclub.webp</image:loc></image:image>
     <image:image><image:loc>https://ronaldoternus.com.br/img/ronaldo-ternus-jovem-pan-dna-empreendedor.webp</image:loc></image:image>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://ronaldoternus.com.br/artigos/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ronaldoternus.com.br/artigos/voce-nao-precisa-de-mais-leads/</loc>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://ronaldoternus.com.br/midia/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://ronaldoternus.com.br/midia/criativy-talk-ep-04-networking/</loc>
@@ -93,5 +93,15 @@
   <url>
     <loc>https://ronaldoternus.com.br/artigos/o-100-por-cento-nao-existe/</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://ronaldoternus.com.br/midia/entrevista-rede-dsc-floripa/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <image:image><image:loc>https://ronaldoternus.com.br/img/ronaldo-ternus-dsc-floripa.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ronaldoternus.com.br/artigos/consultoria-boa-e-aquela-que-acaba/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://ronaldoternus.com.br/img/ronaldo-ternus-retrato-blazer.webp</image:loc></image:image>
   </url>
 </urlset>

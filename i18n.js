@@ -175,7 +175,7 @@ function aplicaBlocos(l){BL.forEach(function(b){var todas=b.pl.concat(b.em);if(l
 function aplica(l){if(LS.indexOf(l)<0)l='pt';cur=l;mudando=true;aplicaEm(document.body,l);aplicaBlocos(l);
  if(C.titulo){document.title=l==='pt'?C.titulo[0]:(C.titulo[LS.indexOf(l)]||C.titulo[0])}
  if(C.desc){var md=document.querySelector('meta[name=description]');if(md)md.setAttribute('content',l==='pt'?C.desc[0]:(C.desc[LS.indexOf(l)]||C.desc[0]))}
- document.documentElement.lang=HL[l];try{localStorage.setItem('ti18n-lang',l)}catch(e){}
+ document.documentElement.lang=HL[l];var cn=document.querySelector('link[rel=canonical]');if(cn){cn.setAttribute('href',location.origin+location.pathname+(l==='pt'?'':'?lang='+l))}try{localStorage.setItem('ti18n-lang',l)}catch(e){}
  var bt=document.querySelector('.ti18n > button');if(bt){bt.querySelector('b').textContent=COD[l];bt.setAttribute('aria-label',(C.rot&&C.rot[l])||'Idioma')}
  [].forEach.call(document.querySelectorAll('.ti18n [data-lang]'),function(a){a.setAttribute('aria-current',a.getAttribute('data-lang')===l?'true':'false')});
  setTimeout(function(){mudando=false},0);if(window.onTi18n)window.onTi18n(l)}

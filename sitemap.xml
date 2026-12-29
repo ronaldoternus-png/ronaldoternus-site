@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ronaldoternus.com.br/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ronaldoternus.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ronaldoternus.com.br/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ronaldoternus.com.br/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ronaldoternus.com.br/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ronaldoternus.com.br/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ronaldoternus.com.br/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ronaldoternus.com.br/"/>
     <image:image><image:loc>https://ronaldoternus.com.br/img/ronaldo-ternus-empresario.webp</image:loc></image:image>
     <image:image><image:loc>https://ronaldoternus.com.br/img/ronaldo-ternus-treinamento-xclub.webp</image:loc></image:image>
     <image:image><image:loc>https://ronaldoternus.com.br/img/ronaldo-ternus-jovem-pan-dna-empreendedor.webp</image:loc></image:image>
@@ -103,5 +110,60 @@
     <loc>https://ronaldoternus.com.br/artigos/consultoria-boa-e-aquela-que-acaba/</loc>
     <lastmod>2026-12-15</lastmod>
     <image:image><image:loc>https://ronaldoternus.com.br/img/ronaldo-ternus-retrato-blazer.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ronaldoternus.com.br/?lang=en</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ronaldoternus.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ronaldoternus.com.br/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ronaldoternus.com.br/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ronaldoternus.com.br/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ronaldoternus.com.br/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ronaldoternus.com.br/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ronaldoternus.com.br/"/>
+  </url>
+  <url>
+    <loc>https://ronaldoternus.com.br/?lang=es</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ronaldoternus.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ronaldoternus.com.br/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ronaldoternus.com.br/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ronaldoternus.com.br/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ronaldoternus.com.br/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ronaldoternus.com.br/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ronaldoternus.com.br/"/>
+  </url>
+  <url>
+    <loc>https://ronaldoternus.com.br/?lang=it</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ronaldoternus.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ronaldoternus.com.br/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ronaldoternus.com.br/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ronaldoternus.com.br/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ronaldoternus.com.br/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ronaldoternus.com.br/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ronaldoternus.com.br/"/>
+  </url>
+  <url>
+    <loc>https://ronaldoternus.com.br/?lang=de</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ronaldoternus.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ronaldoternus.com.br/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ronaldoternus.com.br/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ronaldoternus.com.br/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ronaldoternus.com.br/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ronaldoternus.com.br/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ronaldoternus.com.br/"/>
+  </url>
+  <url>
+    <loc>https://ronaldoternus.com.br/?lang=zh</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ronaldoternus.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ronaldoternus.com.br/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ronaldoternus.com.br/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://ronaldoternus.com.br/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ronaldoternus.com.br/?lang=de"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ronaldoternus.com.br/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ronaldoternus.com.br/"/>
   </url>
 </urlset>
